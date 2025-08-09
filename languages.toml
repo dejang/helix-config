@@ -1,0 +1,29 @@
+[language-server.rust-analyzer.config]
+check.command = "clippy"
+[language-server.pylsp.config.pylsp]
+plugins.ruff.enabled = true
+plugins.black.enabled = true
+
+[language-server.tailwindcss]
+command = "tailwindcss-language-server"
+args = ["--stdio"]
+
+[language-server.vscode-json]
+command = "vscode-json-language-server"
+args = ["--stdio"]
+
+[[language]]
+name = "jsx"
+language-servers = [ "tailwindcss", "typescript-language-server" ]
+
+[[language]]
+name = "tsx"
+language-servers = [ "tailwindcss", "typescript-language-server" ]
+
+[[language]]
+name = "html"
+language-servers = [ "tailwindcss", "vscode-html-language-server" ]
+
+[[language]]
+name = "json"
+language-servers = ["vscode-json", "typescript-language-server"]
