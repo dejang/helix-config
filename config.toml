@@ -4,6 +4,7 @@ theme = "catppuccin_frappe"
 mouse = false
 preview-completion-insert = false
 color-modes = true
+line-number = "relative"
 
 [editor.inline-diagnostics]
 cursor-line="hint"
@@ -12,14 +13,14 @@ cursor-line="hint"
 A-s = [":w", "normal_mode"]
 "S-left" = "move_prev_word_start"
 "S-right" = "move_next_word_start"
-up = "no_op"
-down = "no_op"
-left = "no_op"
-right = "no_op"
-pageup = "no_op"
-pagedown = "no_op"
-home = "no_op"
-end = "no_op"
+# up = "no_op"
+# down = "no_op"
+# left = "no_op"
+# right = "no_op"
+# pageup = "no_op"
+# pagedown = "no_op"
+# home = "no_op"
+# end = "no_op"
 
 [keys.normal]
 A-s = [":w"]

@@ -13,17 +13,35 @@ command = "vscode-json-language-server"
 args = ["--stdio"]
 
 [[language]]
-name = "jsx"
-language-servers = [ "tailwindcss", "typescript-language-server" ]
+name = "javascript"
+language-servers = ["typescript-language-server", "vscode-eslint-language-server"]
+auto-format = true
+formatter = { command = 'npx', args = ["prettier", "--parser", "typescript"] }
+
+[[language]]
+name = "typescript"
+language-servers = ["typescript-language-server", "vscode-eslint-language-server"]
+auto-format = true
+formatter = { command = 'npx', args = ["prettier", "--parser", "typescript"] }
 
 [[language]]
 name = "tsx"
-language-servers = [ "tailwindcss", "typescript-language-server" ]
+language-servers = ["typescript-language-server", "vscode-eslint-language-server"]
+auto-format = true
+formatter = { command = 'npx', args = ["prettier", "--parser", "typescript"] }
+
+[[language]]
+name = "jsx"
+language-servers = ["typescript-language-server", "vscode-eslint-language-server"]
+auto-format = true
+formatter = { command = 'npx', args = ["prettier", "--parser", "typescript"] }
+
+[[language]]
+name = "json"
+auto-format = false
+formatter = { command = 'npx', args = ["prettier", "--parser", "json"] }
 
 [[language]]
 name = "html"
 language-servers = [ "tailwindcss", "vscode-html-language-server" ]
 
-[[language]]
-name = "json"
-language-servers = ["vscode-json", "typescript-language-server"]
